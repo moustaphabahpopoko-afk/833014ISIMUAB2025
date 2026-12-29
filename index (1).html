@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - [Votre nom]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="nom">[Votre nom]</p>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#etudes">Études</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <img class="profil" src="images/profil.jpg" alt="Ma photo de profil">
+      <p>Je m'appelle <strong>[Prénom Nom]</strong>, étudiant en [filière] à [université].</p>
+      <p>[Votre profil, vos objectifs, vos centres d'intérêt.]</p>
+    </section>
+    <section id="etudes">
+      <h2>Études</h2>
+      <div class="grille">
+        <article class="carte"><h3>[Année] - [Diplôme en cours]</h3><p>[Établissement]</p></article>
+        <article class="carte"><h3>[Année] - Baccalauréat</h3><p>[Lycée]</p></article>
+        <article class="carte"><h3>[Année] - [Autre diplôme]</h3><p>[Établissement]</p></article>
+      </div>
+    </section>
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="grille">
+        <article class="carte"><h3>Langages</h3><p>[HTML, CSS, ...]</p></article>
+        <article class="carte"><h3>Technologies</h3><p>[...]</p></article>
+        <article class="carte"><h3>Outils</h3><p>[...]</p></article>
+      </div>
+    </section>
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article class="carte"><h3>Réalisés</h3><p>[Nom et description]</p></article>
+        <article class="carte"><h3>En cours</h3><p>[Nom et description]</p></article>
+        <article class="carte"><h3>Futurs</h3><p>[Vos perspectives]</p></article>
+      </div>
+    </section>
+    <section id="galerie">
+      <h2>Galerie</h2>
+      <div class="galerie">
+        <a href="images/photo1.jpg" target="_blank"><img src="images/photo1.jpg" alt="Photo 1"></a>
+        <a href="images/photo2.jpg" target="_blank"><img src="images/photo2.jpg" alt="Photo 2"></a>
+        <a href="images/photo3.jpg" target="_blank"><img src="images/photo3.jpg" alt="Photo 3"></a>
+        <a href="images/photo4.jpg" target="_blank"><img src="images/photo4.jpg" alt="Photo 4"></a>
+        <a href="images/photo5.jpg" target="_blank"><img src="images/photo5.jpg" alt="Photo 5"></a>
+        <a href="images/photo6.jpg" target="_blank"><img src="images/photo6.jpg" alt="Photo 6"></a>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>E-mail : <a href="mailto:votre@email.com">votre@email.com</a></li>
+        <li>Téléphone : <a href="tel:+224000000000">+224 000 00 00 00</a></li>
+        <li><a href="https://wa.me/224000000000">WhatsApp</a></li>
+        <li><a href="https://facebook.com/votre-profil">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/in/votre-profil">LinkedIn</a></li>
+        <li><a href="https://github.com/votre-compte">GitHub</a></li>
+      </ul>
+      <form action="https://formspree.io/f/VOTRE_ID" method="POST">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Envoyer le message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 [Votre nom]</p>
+  </footer>
+</body>
+</html>
